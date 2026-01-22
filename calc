@@ -6,3 +6,7 @@ y=a-b
 
 z=a*b
 
+#new feature 1.2
+
+a=x%y
+
