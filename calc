@@ -2,3 +2,7 @@ x=a+b
 
 y=a-b
 
+#new feature
+
+z=a*b
+
